@@ -53,8 +53,12 @@ window.onload = function () {
     wireAuthNavigation();
     wireEventHandlers();
 
-    // Always land on login page
-    showLogin();
+    const currentUser = getCurrentUser();
+    if (currentUser) {
+        onLoginSuccess(currentUser);
+    } else {
+        showLogin();
+    }
 
     updateUsersTable();
 };
@@ -269,7 +273,7 @@ function handleSetBudget() {
         return;
     }
 
-    // Add on top of existing budget
+    // ADD to existing budget instead of replacing it
     budget += value;
     document.getElementById("budget-input").value = "";
     saveUserData();

@@ -93,14 +93,14 @@
                 </div>
 
                 <div class="grid-2">
-                    <!-- Set budget (adds on top) -->
+                    <!-- Set budget (now adds on top) -->
                     <div class="card">
                         <h3>Set Budget</h3>
                         <label for="budget-input" class="field-label">Add to budget</label>
                         <input type="number" id="budget-input" placeholder="e.g. 5000" />
                         <div id="budget-error" class="error-message">Enter a positive number.</div>
                         <button id="btn-set-budget" class="btn">Add to Budget</button>
-                        <p class="muted small-text">Each time you click, the amount is added to your existing budget.</p>
+                        <p class="muted small-text">Each click increases your budget by the amount entered.</p>
                     </div>
 
                     <!-- Add expense -->
@@ -175,7 +175,7 @@
             <!-- REPORTS TAB -->
             <section id="tab-reports" class="tab-section" style="display:none;">
                 <h2>Reports</h2>
-                <p class="section-help">Generate a written summary of your current spending.</p>
+                <p class="section-help">Generate a simple written report based on your current data.</p>
 
                 <div class="card">
                     <h3>Spending Report</h3>
@@ -185,7 +185,7 @@
 
                 <div class="card">
                     <h3>Manage Categories</h3>
-                    <p class="small-text">Add categories that match your needs, such as "Fees" or "Subscriptions".</p>
+                    <p class="small-text">Add categories that match your personal spending (for example, "Fees" or "Subscriptions").</p>
                     <div class="category-row">
                         <input type="text" id="new-category-name" placeholder="New category name" />
                         <button id="btn-add-category" class="btn">Add Category</button>

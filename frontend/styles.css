@@ -1,8 +1,8 @@
 :root {
-    --bg: #f1f3f6;
+    --bg: #f4f5f7;
     --bg-dark: #1f2933;
     --card-bg: #ffffff;
-    --card-bg-dark: #253041;
+    --card-bg-dark: #27323f;
     --border: #d0d7de;
     --border-dark: #3d4a5a;
     --text: #111827;
@@ -24,6 +24,7 @@ body {
     background: var(--bg);
     color: var(--text);
     min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 body.dark-mode {
@@ -54,7 +55,8 @@ body.dark-mode {
     background: var(--card-bg);
     border: 1px solid var(--border);
     padding: 24px 24px 20px;
-    border-radius: 6px;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
 }
 
 body.dark-mode .auth-card {
@@ -178,7 +180,7 @@ a:hover {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 12px 20px;
+    padding: 10px 16px;
     border-bottom: 1px solid var(--border);
     background: #ffffff;
 }
@@ -231,7 +233,7 @@ body.dark-mode .tab-nav {
 .tab-btn {
     border: none;
     background: transparent;
-    padding: 10px 16px;
+    padding: 8px 14px;
     cursor: pointer;
     font-size: 0.95rem;
 }
@@ -242,33 +244,33 @@ body.dark-mode .tab-nav {
 }
 
 .content {
-    padding: 20px;
+    padding: 16px;
 }
 
 .section-help {
     font-size: 0.9rem;
     color: var(--text-muted);
-    margin-bottom: 16px;
+    margin-bottom: 12px;
 }
 
 .grid-3 {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-    margin-bottom: 18px;
+    gap: 12px;
+    margin-bottom: 16px;
 }
 
 .grid-2 {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
-    margin-bottom: 18px;
+    gap: 12px;
+    margin-bottom: 16px;
 }
 
 .card {
     background: var(--card-bg);
     border: 1px solid var(--border);
-    padding: 14px 14px 12px;
+    padding: 12px 12px 10px;
     border-radius: 6px;
 }
 
@@ -289,7 +291,7 @@ body.dark-mode .card {
 
 .field-label {
     font-size: 0.85rem;
-    margin-top: 6px;
+    margin-top: 4px;
     margin-bottom: 2px;
 }
 
@@ -382,7 +384,7 @@ body.dark-mode .table td {
     max-width: 95%;
     background: var(--card-bg);
     border: 1px solid var(--border);
-    padding: 14px 16px 12px;
+    padding: 12px 14px 12px;
     border-radius: 6px;
 }
 
@@ -395,11 +397,11 @@ body.dark-mode .modal-card {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
 }
 
 .setting-group {
-    margin-bottom: 12px;
+    margin-bottom: 10px;
     font-size: 0.9rem;
 }
 
